@@ -1,6 +1,6 @@
 # Portfolio de compétences
 
-**Orientation :**
+**Orientation : Géologie**
 
 [Lien de l'arbre des connaissances](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/) *(filtre sur ton orientation)*
 
@@ -10,11 +10,11 @@
 
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
-4. 
-5. 
+1. **TELEDE-3** : Traitement Python télédetection
+2. **CAMPTERRGEOL-2** : Données structurales terrain
+3. **GEOCENVI-8** : Réalisation vidéo scientifique
+4. **GEOINFII-4** : Analyse spatiale données
+5. **Responsable matériel** : Gestion stock logistique
 
 ---
 

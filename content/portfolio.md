@@ -24,8 +24,3 @@
 | **CAMPTERRGEOL-2** : Données structurales terrain |  |  |  |
 | **GEOCENVI-8** : Réalisation vidéo scientifique |  |  |  |
 |  **Responsable matériel** : Gestion stock logistique | PV de l'association suite à l'assemblée générale de 2026 | Création d'un stock pour éviter l'arrêt de l'activité pour cause de casse | Email de confirmation de commande dans ma boîte mail personnelle |
-
----
-
-*Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
-
